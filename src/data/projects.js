@@ -3,6 +3,7 @@ import bazardor from "../assets/projects/bazardor.png";
 import booknook from "../assets/projects/booknook.png";
 import hireloop from "../assets/projects/hireloop.png";
 import hostel from "../assets/projects/hostel.png";
+import mentorlagbe from "../assets/projects/mentorlagbe.png";
 
 const projects = [
   {
@@ -114,6 +115,33 @@ const projects = [
       "Introduce automated hostel notifications.",
     ],
   },
+  {
+  id: 5,
+  title: "MentorLagbe",
+  category: "Tuition & Mentorship Platform",
+  image: mentorlagbe,
+  technologies: [
+    "React",
+    "Tailwind CSS",
+    "Node.js",
+    "Express.js",
+    "MongoDB",
+  ],
+  description:
+    "A web-based tuition and mentorship platform designed to connect students with suitable tutors. Users can explore tuition opportunities, apply for tutoring positions, and manage their activities.",
+  live: "https://mentor-lagbe-flax.vercel.app/",
+  github: "https://github.com/rafajahan7/MentorLagbe",
+  challenges: [
+    "Designing a platform that connects students and tutors.",
+    "Managing tuition listings and tutor applications.",
+    "Creating a user-friendly interface for managing opportunities.",
+  ],
+  future: [
+    "Add advanced tutor search and filtering.",
+    "Implement real-time messaging.",
+    "Add tutor reviews and ratings.",
+  ],
+},
 ];
 
 export default projects;
